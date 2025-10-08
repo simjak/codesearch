@@ -1,0 +1,26 @@
+{
+  "name": "template-custom",
+  "queries": [
+    {
+      "id": "example-1",
+      "query": "Where are SSL certificates verified?",
+      "relevant": [
+        {
+          "path_regex": "adapters\\.py",
+          "summary_regex": "verify|SSL|cert"
+        }
+      ],
+      "k": 10
+    },
+    {
+      "id": "example-2",
+      "query": "How are HTTP adapters mounted?",
+      "relevant": [
+        {
+          "path_regex": "sessions\\.py",
+          "signature_regex": "mount|adapters"
+        }
+      ]
+    }
+  ]
+}
